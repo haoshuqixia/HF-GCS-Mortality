@@ -1,0 +1,9 @@
+# Copy outside the checkout. Relative paths resolve from the copied file.
+mimic = "restricted/mimic-iv-3.1"
+eicu = "restricted/eicu-collaborative-research-database-2.0.zip"
+output = "private-runs/new-run"
+workers = 6
+# Optional paths for separately installed dependencies.
+# fonts = "fonts"
+# r_library = "r-library"
+# document_python = "document-env/bin/python3"

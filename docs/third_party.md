@@ -1,0 +1,7 @@
+# Third-party software and methods
+
+The repository contains project scripts. It does not bundle datasets, package source trees, installed executables, model objects, font files or previously rendered images. The flow diagram uses a programmatic layout based on the study team's black-and-white timeline. Confirm permission for distribution of that design and the project code before licensing.
+
+The Python score calculation in 05_secondary_analysis/describe.py follows Gray's 1988 method and the finite tie corrections used by [cmprsk](https://cran.r-project.org/package=cmprsk). R validates the statistic with cuminc. The original [Fortran implementation](https://github.com/cran/cmprsk/blob/master/src/crstm.f) is not distributed here. Review any derivative-work obligations before granting redistribution rights. See Gray RJ. A class of K-sample tests for comparing the cumulative incidence of a competing risk. Annals of Statistics. 1988. doi:10.1214/aos/1176350951.
+
+R, cmprsk and sandwich retain their respective GPL terms. The survival package uses LGPL version 2 or later. Consult the installed package DESCRIPTION files. NumPy, pandas, SciPy, statsmodels, scikit-learn, threadpoolctl and pypdf use BSD-family terms. Matplotlib and Pillow have their own license files. python-docx uses the MIT license. These licenses apply to the dependencies individually. They do not establish a license for the study scripts. Times New Roman must be obtained separately under applicable font terms.

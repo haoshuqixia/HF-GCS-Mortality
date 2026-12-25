@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software and the source databases when reporting analyses."
+type: software
+title: "HF-GCS-Mortality: First-day changes in Glasgow Coma Scale scores and 28-day in-hospital mortality in critically ill patients with heart failure: a two-cohort landmark study"
+version: "1.0.0"
+authors:
+  - family-names: Jiang
+    given-names: Ming
+  - family-names: Xu
+    given-names: Shijie
+  - family-names: Zhou
+    given-names: Ya
+  - family-names: Liu
+    given-names: Minghao
+keywords:
+  - heart failure
+  - Glasgow Coma Scale
+  - critical care
+  - landmark analysis
