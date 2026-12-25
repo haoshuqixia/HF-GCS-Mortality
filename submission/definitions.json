@@ -1,0 +1,286 @@
+{
+  "creat": [
+    "Creatinine, mg/dL",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 0.1–40"
+  ],
+  "bun": [
+    "BUN, mg/dL",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 1–350"
+  ],
+  "na": [
+    "Sodium, mmol/L",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 95–200"
+  ],
+  "cl": [
+    "Chloride",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 55–165"
+  ],
+  "bicarb": [
+    "Bicarbonate",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 2–60"
+  ],
+  "hgb": [
+    "Hemoglobin, g/dL",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 3–24"
+  ],
+  "rdw": [
+    "RDW, %",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 8–40"
+  ],
+  "plt": [
+    "Platelets, billion/L",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 1–2000"
+  ],
+  "wbc": [
+    "WBC, billion/L",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 0.1–250"
+  ],
+  "glu": [
+    "Glucose, mg/dL",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 10–1400"
+  ],
+  "alb": [
+    "Albumin, g/dL",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 0.5–7"
+  ],
+  "k": [
+    "Potassium, mmol/L",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 1.5–10"
+  ],
+  "mg": [
+    "Magnesium",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 0.3–10"
+  ],
+  "phos": [
+    "Phosphate",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 0.1–20"
+  ],
+  "lact": [
+    "Lactate, mmol/L",
+    "First valid specimen, median of ties. Chart and store or revision before 24 h. 0.1–40"
+  ],
+  "af": [
+    "Atrial fibrillation",
+    "Index hospitalization in MIMIC-IV. First-day diagnoses or medical history in eICU-CRD."
+  ],
+  "cad": [
+    "Coronary disease",
+    "Index hospitalization in MIMIC-IV. First-day diagnoses or medical history in eICU-CRD."
+  ],
+  "dm": [
+    "Diabetes",
+    "Index hospitalization in MIMIC-IV. First-day diagnoses or medical history in eICU-CRD."
+  ],
+  "htn": [
+    "Hypertension",
+    "Index hospitalization in MIMIC-IV. First-day diagnoses or medical history in eICU-CRD."
+  ],
+  "ckd": [
+    "Chronic kidney disease",
+    "Index hospitalization in MIMIC-IV. First-day diagnoses or medical history in eICU-CRD."
+  ],
+  "copd": [
+    "COPD",
+    "Index hospitalization in MIMIC-IV. First-day diagnoses or medical history in eICU-CRD."
+  ],
+  "stroke": [
+    "Prior cerebrovascular disease",
+    "Index hospitalization in MIMIC-IV. First-day diagnoses or medical history in eICU-CRD."
+  ],
+  "dementia": [
+    "Dementia",
+    "Index hospitalization in MIMIC-IV. First-day diagnoses or medical history in eICU-CRD."
+  ],
+  "brain": [
+    "Brain injury",
+    "Index hospitalization in MIMIC-IV. All unit diagnoses in eICU-CRD."
+  ],
+  "arrest": [
+    "Cardiac arrest",
+    "Index hospitalization in MIMIC-IV. All unit diagnoses in eICU-CRD."
+  ],
+  "age": [
+    "Age, years",
+    "Adults, capped at 90"
+  ],
+  "male": [
+    "Male",
+    "Male 1, female 0, other missing"
+  ],
+  "ed": [
+    "Emergency department admission",
+    "Emergency department registration time recorded in MIMIC-IV or emergency department listed as the admission source in eICU-CRD."
+  ],
+  "postop": [
+    "Elective / postoperative proxy",
+    "Elective or same-day surgical admission in MIMIC-IV. Admission from the operating room, recovery room or postanesthesia care unit in eICU-CRD."
+  ],
+  "hr": [
+    "Heart rate, bpm",
+    "20–250 bpm. Median of hourly medians. Early subset uses first 6 h."
+  ],
+  "rr": [
+    "Respiratory rate, /min",
+    "4–80/min. Median of hourly medians. Early subset uses first 6 h."
+  ],
+  "map": [
+    "MAP, mmHg",
+    "25–200 mmHg. Cuff DBP < SBP, MAP between DBP and SBP. Median of hourly medians. Early subset uses first 6 h."
+  ],
+  "spo": [
+    "SpO2, %",
+    "50–100%. Median of hourly medians. Early subset uses first 6 h."
+  ],
+  "temp": [
+    "Temperature, °C",
+    "28–44 °C after conversion from °F using (°F − 32)/1.8 when needed."
+  ],
+  "bmi": [
+    "BMI, kg/m²",
+    "kg/m², 10–90. Allow admission anthropometry up to 60 s early. Height 120–225 cm, weight 25–300 kg."
+  ],
+  "HF": [
+    "Heart failure",
+    "Any qualifying diagnosis, not necessarily acute HF"
+  ],
+  "principal": [
+    "Principal HF diagnosis",
+    "Strict HF proxy"
+  ],
+  "hfprior": [
+    "Broader primary HF definition",
+    "First-listed HF or hypertensive heart disease with HF in MIMIC-IV. HF flagged as primary in the eICU-CRD diagnosis tree."
+  ],
+  "hfearly": [
+    "First-day HF diagnosis",
+    "HF diagnosis recorded during the first 24 h in eICU-CRD."
+  ],
+  "elective": [
+    "Elective admission",
+    "Explicit flags only, unrecorded treated as absent"
+  ],
+  "post": [
+    "Postoperative admission",
+    "Proxy for postoperative admission, not a chart adjudication"
+  ],
+  "surgical": [
+    "Surgical ICU",
+    "Non-surgical excludes explicit categories, mixed ICUs remain"
+  ],
+  "neuro": [
+    "Neurological admission",
+    "Neurological ICU admission or a neurological primary diagnosis (MIMIC-IV) or admission diagnosis (eICU-CRD)."
+  ],
+  "cpr": [
+    "Cardiopulmonary resuscitation",
+    "Supplement to arrest diagnosis"
+  ],
+  "shock": [
+    "Cardiogenic shock",
+    "Exploratory concurrent diagnosis"
+  ],
+  "acute": [
+    "Acute HF",
+    "Acute or acute-on-chronic code"
+  ],
+  "chronic": [
+    "Chronic HF",
+    "Chronic code without acute flag"
+  ],
+  "GCS": [
+    "GCS",
+    "MIMIC-IV requires concurrent eye (1–4), verbal (1–5) and motor (1–6) scores. No verbal score was imputed for intubation. eICU-CRD uses recorded totals (3–15). Assessment and entry must occur within [0, 24 h)."
+  ],
+  "grp": [
+    "Hourly GCS pattern",
+    "0 A 15 to 15, 1 B <15 to 15, 2 C 15 to <15, 3 D <15 to <15, −1 excluded. Hourly medians."
+  ],
+  "four": [
+    "Initial GCS of 15, four subgroups",
+    "Initial 15 only. 0 all 15, 1 dip then 15, 2 final >13 and <15, 3 final ≤13"
+  ],
+  "rgrp": [
+    "Unaggregated GCS pattern",
+    "First and last unaggregated. Same eligibility as hourly analysis."
+  ],
+  "opp": [
+    "Time available for recovery",
+    "Last measurement time minus first attainment of the nadir, hours"
+  ],
+  "venttimebin": [
+    "Ventilation / airway record",
+    "Any record, not equivalent to invasive ventilation"
+  ],
+  "sedbin": [
+    "Sedative infusion",
+    "Infusion record. Broader exclusion includes MIMIC boluses."
+  ],
+  "nmb": [
+    "Neuromuscular blockade",
+    "Recorded blockade only"
+  ],
+  "pressorbin": [
+    "Vasopressor infusion",
+    "First day proxy"
+  ],
+  "rrt": [
+    "Renal replacement record",
+    "Any procedure record"
+  ],
+  "sofa": [
+    "Non-neurological SOFA score",
+    "Sum of the worst scores for five non-neurological domains (0–4 each) in the first 24 h. Unmeasured domains scored 0 (MIMIC-IV only)."
+  ],
+  "death": [
+    "28-day in-hospital death",
+    "Same admission death after hour 24 through hour 672"
+  ],
+  "event": [
+    "Hospital outcome",
+    "0 still admitted on day 28, 1 death, 2 live discharge"
+  ],
+  "cc": [
+    "Complete case",
+    "Eligible and all 24 Model 2 covariates available"
+  ],
+  "sbp": [
+    "Cuff SBP, mmHg",
+    "Median of hourly medians of valid cuff systolic blood pressure measurements during the first 24 h."
+  ],
+  "first": [
+    "First GCS",
+    "First observed hourly median GCS score during the first 24 h."
+  ],
+  "last": [
+    "Last GCS",
+    "Last observed hourly median GCS score during the first 24 h."
+  ],
+  "minimum": [
+    "Minimum GCS",
+    "Lowest observed hourly median GCS score during the first 24 h."
+  ],
+  "hours": [
+    "GCS hours recorded",
+    "Number of hourly intervals with a valid GCS assessment during the first 24 h."
+  ],
+  "fh": [
+    "First hour bin",
+    "First hourly interval with a valid GCS assessment, indexed from 0 to 23 after ICU admission."
+  ],
+  "lh": [
+    "Last hour bin",
+    "Last hourly interval with a valid GCS assessment, indexed from 0 to 23 after ICU admission."
+  ],
+  "icu": [
+    "ICU stay, days",
+    "Time from ICU admission to ICU exit, in days."
+  ],
+  "los": [
+    "Hospital stay, days",
+    "Time from hospital admission to hospital discharge, in days."
+  ],
+  "span": [
+    "GCS observation span, h",
+    "Last minus first occupied hour bin"
+  ]
+}

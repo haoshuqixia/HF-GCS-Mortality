@@ -2,7 +2,7 @@
 
 **First-day changes in Glasgow Coma Scale scores and 28-day in-hospital mortality in critically ill patients with heart failure: a two-cohort landmark study**
 
-Research software v1.0.0 · Target journal *Frontiers in Cardiovascular Medicine*
+Research software v1.1.0 · Target journal *Frontiers in Cardiovascular Medicine*
 
 ## Study overview and objectives
 
@@ -52,9 +52,17 @@ The full command starts with raw records, checks the source versions and refuses
 | 09_supplementary_analysis | Perform imputation, check timing and assemble the results registry |
 | 10_quality_control | Validate with SQLite, independent Python calculations and R |
 
+## V2.5 publication files
+
+After the protected run, execute the following command with a fresh destination.
+
+    python -B build_submission.py /secure/run /secure/new-publication
+
+The publication stage reorganizes the same estimates into six supplementary figures, ten tables, eight methods sections and a workbook with 21 worksheets. It preserves the six main figures and three tables. See the [run instructions](docs/reproducibility_guide.md#publishing-the-reorganized-supplement) and [panel crosswalk](docs/v24_to_v25_crosswalk.md). The prior [v1.0.0 release](https://github.com/haoshuqixia/HF-GCS-Mortality/releases/tag/v1.0.0) remains the analysis reference.
+
 ## Statistical analyses and manuscript outputs
 
-See [variable definitions](docs/variable_definitions.md) and [statistical methods](docs/statistical_methods.md) for group definitions, adjustment sets, competing risks, missingness, resampling, sensitivity analyses and prediction. [The manuscript map](docs/manuscript_mapping.md) links Figures 1–6, Tables 1–3, Figures S1–S9 and Tables S1–S17 to code, inputs and output files. The release includes source code and documentation only.
+See [variable definitions](docs/variable_definitions.md) and [statistical methods](docs/statistical_methods.md) for group definitions, adjustment sets, competing risks, missingness, resampling, sensitivity analyses and prediction. [The manuscript map](docs/manuscript_mapping.md) links the original Figures 1–6, Tables 1–3, Figures S1–S9 and Tables S1–S17 to code, inputs and output files. The release includes source code and documentation only.
 
 ## Data availability, ethics and privacy
 
@@ -62,7 +70,7 @@ Both sources contain de-identified clinical records subject to controlled access
 
 ## Code availability and citation
 
-The analysis entry point is `run_all.py`. This source distribution has no dependency on a prior run or on the manuscript. Cite Jiang M, Xu S, Zhou Y and Liu M, *HF-GCS-Mortality*, version 1.0.0, using [CITATION.cff](CITATION.cff). Cite both database versions separately following the dataset pages.
+The analysis entry point is `run_all.py`. This source distribution has no dependency on a prior run or on the manuscript. Cite Jiang M, Xu S, Zhou Y and Liu M, *HF-GCS-Mortality*, version 1.1.0, using [CITATION.cff](CITATION.cff). Cite both database versions separately following the dataset pages.
 
 ## License
 

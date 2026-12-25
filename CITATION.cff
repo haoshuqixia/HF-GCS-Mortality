@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "Please cite this software and the source databases when reporting analyses."
 type: software
 title: "HF-GCS-Mortality: First-day changes in Glasgow Coma Scale scores and 28-day in-hospital mortality in critically ill patients with heart failure: a two-cohort landmark study"
-version: "1.0.0"
+version: "1.1.0"
+repository-code: "https://github.com/haoshuqixia/HF-GCS-Mortality"
 authors:
   - family-names: Jiang
     given-names: Ming
